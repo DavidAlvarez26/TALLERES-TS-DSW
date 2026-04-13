@@ -1,0 +1,51 @@
+body {
+  background-color: #f6f7f8;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.top-bar {
+  background-color: #38a5b7;
+  padding: 18px 28px;
+  border-bottom: 1px solid #2b8796;
+}
+
+.top-bar h1 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.table {
+  background-color: white;
+}
+
+.serie-name {
+  color: #1369b1;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.serie-name:hover {
+  text-decoration: underline;
+}
+
+.average-text {
+  font-weight: 600;
+  margin-top: 12px;
+}
+
+.detail-space {
+  min-height: 320px;
+}
+
+.card img {
+  height: 210px;
+  object-fit: cover;
+}
+
+@media (max-width: 767px) {
+  .detail-space {
+    margin-top: 18px;
+  }
+}

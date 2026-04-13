@@ -1,0 +1,9 @@
+{
+  "name": "taller-ts-1",
+  "version": "1.0.0",
+  "description": "Taller TypeScript 1 - listado de series",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {}
+}
